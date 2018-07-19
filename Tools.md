@@ -6,3 +6,5 @@ This is an incomplete list of some cool tools I'll be looking to implement:
 * [Capirca](https://github.com/google/capirca)
 * [Drawthe.net](https://github.com/cidrblock/drawthe.net)
 * [Subnetter](https://github.com/cidrblock/subnetter)
+* [Napalm-Logs](http://napalm-logs.readthedocs.io/en/latest/)
+* [YANG Models](https://github.com/YangModels/yang)
