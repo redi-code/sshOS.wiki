@@ -1,5 +1,4 @@
-Welcome to the sshOS roadmap! As you can tell this repository is pretty empty right now. 
-This pages is intended to show a simple way forward for the project and maybe even future goals.
+This page is intended to show a simple way forward for the project and some future goals.
 
 sshOS is intended to be a quick install on a user computer that will be used to manage and configure network equipment.
 
