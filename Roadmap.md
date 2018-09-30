@@ -3,7 +3,7 @@ This page is intended to show a simple way forward for the project and some futu
 sshOS is intended to be a quick install on a user computer that will be used to manage and configure network equipment.
 
 I will be focusing on these main points:
-* CentOS (RHEL Compatible) Kickstart for a network engineering friendly environment
+* CentOS (RHEL Compatible) script for a network engineering friendly environment
 * Simple Tools (i.e. NetBox, RANCID, Expect, Device Logging etc.)
 * Configuring Tool Integration, using data from one tool to supply the others
 * Tool Enhancement (i.e. Regex based SSH coloration)
